@@ -23,32 +23,34 @@
       btn.focus();
     }
   });
-  window.matchMedia('(min-width: 900px)').addEventListener('change', function (e) {
+  window.matchMedia('(min-width: 641px)').addEventListener('change', function (e) {
     if (e.matches) setMenu(false);
   });
 
-  // Abierto / cerrado (martes a domingo 07:00 a 23:00, lunes cerrado; hora de Buenos Aires)
+  // Abierto / cerrado: todos los días 07:00 a 23:00 (hora de Buenos Aires)
   var OPEN = 7 * 60, CLOSE = 23 * 60;
   var fmt = new Intl.DateTimeFormat('en-GB', {
     timeZone: 'America/Argentina/Buenos_Aires',
-    weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+    hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
   });
 
   function updateStatus() {
-    var parts = fmt.formatToParts(new Date());
-    var h = 0, m = 0, day = '';
-    parts.forEach(function (p) {
+    var h = 0, m = 0;
+    fmt.formatToParts(new Date()).forEach(function (p) {
       if (p.type === 'hour') h = parseInt(p.value, 10);
       if (p.type === 'minute') m = parseInt(p.value, 10);
-      if (p.type === 'weekday') day = p.value;
     });
     var mins = h * 60 + m;
-    var monday = day === 'Mon';
-    var open = !monday && mins >= OPEN && mins < CLOSE;
-    var closedText = monday ? 'Cerrado hoy · abre mañana 07:00' : 'Cerrado · abre ' + (day === 'Sun' && mins >= CLOSE ? 'el martes ' : '') + '07:00';
+    var open = mins >= OPEN && mins < CLOSE;
+    var long = open ? 'Abierto ahora · hasta las 23:00'
+      : (mins < OPEN ? 'Cerrado · abrimos hoy a las 07:00' : 'Cerrado · mañana desde las 07:00');
+    var short = open ? 'Abierto ahora' : 'Cerrado ahora · abrimos 07:00';
     document.querySelectorAll('[data-status]').forEach(function (el) {
       el.classList.toggle('is-open', open);
-      el.querySelector('[data-status-text]').textContent = open ? 'Abierto ahora' : closedText;
+      var l = el.querySelector('[data-status-text]');
+      var s = el.querySelector('[data-status-short]');
+      if (l) l.textContent = long;
+      if (s) s.textContent = short;
     });
   }
   updateStatus();

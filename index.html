@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>La Panadería de Green Garden</title>
-<meta name="description" content="Pan, facturas y café todos los días. La Panadería de Green Garden, Calle 11 N° 871 e/ 49 y 50, La Plata. Abierto de martes a domingo de 07:00 a 23:00.">
+<meta name="description" content="Pan, facturas y café todos los días. La Panadería de Green Garden, Calle 11 N° 871 e/ 49 y 50, La Plata. Abierto todos los días de 07:00 a 23:00.">
 <meta name="theme-color" content="#002f2a">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_AR">
@@ -25,7 +25,7 @@
 <link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Bakery","name":"La Panadería de Green Garden","url":"https://lapanaderiagreengarden.com.ar/","image":"https://lapanaderiagreengarden.com.ar/assets/img/og-image.jpg","description":"Pan, facturas, pastelería y café para llevar, al lado de Green Garden.","servesCuisine":"Panadería","sameAs":["https://www.instagram.com/lapanaderiagreengarden/"],"address":{"@type":"PostalAddress","streetAddress":"Calle 11 N° 871 e/ 49 y 50","addressLocality":"La Plata","addressRegion":"Buenos Aires","addressCountry":"AR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"07:00","closes":"23:00"}],"parentOrganization":{"@type":"Organization","name":"Green Garden","url":"https://www.greengarden.com.ar"}}
+{"@context":"https://schema.org","@type":"Bakery","name":"La Panadería de Green Garden","url":"https://lapanaderiagreengarden.com.ar/","image":"https://lapanaderiagreengarden.com.ar/assets/img/og-image.jpg","description":"Pan, facturas, pastelería y café para llevar, al lado de Green Garden.","servesCuisine":"Panadería","sameAs":["https://www.instagram.com/lapanaderiagreengarden/"],"address":{"@type":"PostalAddress","streetAddress":"Calle 11 N° 871 e/ 49 y 50","addressLocality":"La Plata","addressRegion":"Buenos Aires","addressCountry":"AR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"07:00","closes":"23:00"}],"parentOrganization":{"@type":"Organization","name":"Green Garden","url":"https://www.greengarden.com.ar"}}
 </script>
 <link rel="preload" href="assets/fonts/GreenFont-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/GreenFont-Numeros.woff2" as="font" type="font/woff2" crossorigin>
@@ -34,86 +34,104 @@
 </head>
 <body>
 <a class="skip" href="#inicio">Saltar al contenido</a>
+<div class="page">
+
+<div class="topbar">
+  <div class="topbar-in">
+    <div class="status" data-status role="status"><span class="dot" aria-hidden="true"></span><span data-status-text>Abierto ahora · hasta las 23:00</span></div>
+    <div class="topaddr"><span>Lunes a lunes · 07:00 a 23:00</span><i aria-hidden="true"></i><span>Calle 11 N° 871 e/ 49 y 50 · La Plata</span></div>
+  </div>
+</div>
 
 <header class="site-header">
   <div class="header-in">
     <a class="brand" href="#inicio" aria-label="La Panadería de Green Garden, ir al inicio">
-      <img src="assets/img/pan-iso.webp" alt="" width="30" height="42">
-      <span class="brand-txt">
-        <span class="brand-name">La Panadería</span>
-      </span>
+      <img src="assets/img/pan-iso.webp" alt="" width="31" height="44">
+      <span class="brand-txt"><span class="brand-name">La Panadería</span><span class="brand-sub">de Green Garden</span></span>
     </a>
     <nav class="nav-desk" aria-label="Principal">
-      <a href="#mirada">La panadería</a>
+      <a href="#obrador">El obrador</a>
       <a href="#horneamos">Qué horneamos</a>
-      <a href="#vereda">Para llevar</a>
+      <a href="#llevar">Para llevar</a>
       <a href="#visitanos">Dónde estamos</a>
     </nav>
-    <div class="header-right">
-      <div class="status desk" data-status role="status">
-        <span class="dot" aria-hidden="true"></span><span data-status-text>Abierto ahora</span>
-      </div>
-      <a class="btn btn-gold cta-desk" href="https://www.google.com/maps/search/?api=1&amp;query=Calle%2011%20871%2C%20La%20Plata%2C%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a>
-      <button type="button" class="menu-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-mob">
-        <svg class="ico-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
-        <svg class="ico-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
-      </button>
-    </div>
+    <a class="btn btn-solid btn-sm cta-desk" href="https://www.google.com/maps/search/?api=1&amp;query=Calle%2011%20871%2C%20La%20Plata%2C%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d6b36a" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+      Cómo llegar
+    </a>
+    <button type="button" class="menu-btn" id="menu-btn" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav-mob">
+      <svg class="ico-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+      <svg class="ico-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
   </div>
   <nav class="nav-mob" id="nav-mob" aria-label="Menú móvil">
-    <a href="#mirada">La panadería <span>→</span></a>
+    <a href="#obrador">El obrador <span>→</span></a>
     <a href="#horneamos">Qué horneamos <span>→</span></a>
-    <a href="#vereda">Para llevar <span>→</span></a>
+    <a href="#llevar">Para llevar <span>→</span></a>
     <a href="#visitanos">Dónde estamos <span>→</span></a>
-    <div class="status" data-status><span class="dot" aria-hidden="true"></span><span><span data-status-text>Abierto ahora</span> · Martes a domingo 07:00 — 23:00</span></div>
+    <a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&amp;query=Calle%2011%20871%2C%20La%20Plata%2C%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a>
   </nav>
 </header>
 
 <main>
   <section id="inicio" class="hero">
-    <div class="wrap hero-top">
-      <h1><img src="assets/img/pan-logo.webp" alt="La Panadería de Green Garden — Alma artesanal" width="672" height="473" fetchpriority="high" decoding="async"></h1>
-      <p class="hero-lead">Pan, facturas y café todos los días. Al lado de Green Garden, desde las siete de la mañana.</p>
-      <div class="hero-btns">
-        <a class="btn btn-solid" href="#horneamos">Mirá qué hacemos</a>
-        <a class="btn btn-line" href="#visitanos">Cómo llegar</a>
+    <div class="wrap grid2 hero-in">
+      <div class="hero-txt">
+        <div class="hero-eyebrow"><span class="eyebrow">Alma artesanal</span></div>
+        <h1>Pan del día <span>desde las 7</span> de la mañana</h1>
+        <p class="lead">Pan, facturas, pastelería y café. Amasamos y horneamos acá mismo, puerta con puerta con Green Garden.</p>
+        <div class="hero-btns">
+          <a class="btn btn-solid" href="#horneamos">Mirá qué horneamos</a>
+          <a class="btn btn-line" href="#visitanos">Dónde estamos</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>07 a 23</strong><small>horario de atención</small></div>
+          <div><strong>LUN a LUN</strong><small>abierto todos los días</small></div>
+          <div><strong>Calle 11</strong><small>e/ 49 y 50 · N° 871</small></div>
+        </div>
       </div>
-      <div class="hero-meta">
-        <div class="dato-num"><strong>07–23</strong><small>horario de atención</small></div>
-        <div class="dato-num"><strong>Mar–Dom</strong><small>lunes cerrado</small></div>
-        <div class="dato-num"><strong>N° 871</strong><small>Calle 11 e/ 49 y 50</small></div>
-      </div>
-    </div>
-    <div class="wrap hero-photo">
-      <figure class="photo photo-wide">
-        <img class="cover" src="assets/img/fachada-la-panaderia.webp" width="900" height="1600" decoding="async" alt="Frente de La Panadería de Green Garden con el cartel iluminado, la puerta de madera abierta y el mostrador con panes al fondo">
-      </figure>
-    </div>
-  </section>
-
-  <section id="mirada" class="dark on-dark" aria-labelledby="mirada-titulo">
-    <div class="wrap section split">
-      <div class="col-text">
-        <span class="eyebrow">El obrador, a la vista</span>
-        <h2 id="mirada-titulo">Todo pasa delante tuyo</h2>
-        <div class="divider left" aria-hidden="true"><i></i></div>
-        <p class="lead">Amasamos y horneamos acá mismo, con equipamiento profesional que nos permite lograr siempre el mismo resultado. Lo que ves en la vidriera salió del horno hoy.</p>
-        <ul class="pasos">
-          <li><span class="num">I</span>Amasado en el local</li>
-          <li><span class="num">II</span>Horneado del día</li>
-          <li><span class="num">III</span>Calidad constante</li>
-        </ul>
-      </div>
-      <div class="col-media">
-        <figure class="photo photo-dark photo-obrador">
-          <img class="cover" src="assets/img/obrador.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Obrador de La Panadería: mesa de trabajo de madera y acero inoxidable, laminadora y batidoras sobre piso damero">
-        </figure>
+      <div class="hero-media">
+        <div class="hero-ring lp-b2" aria-hidden="true"></div>
+        <div class="blob hero-photo lp-b1">
+          <img src="assets/img/hero-fachada.webp" width="560" height="740" fetchpriority="high" decoding="async" alt="Frente de La Panadería con el cartel iluminado, el número 871, la puerta de madera y flores en la vereda">
+        </div>
+        <div class="sello">
+          <svg viewBox="0 0 160 160" aria-hidden="true">
+            <defs><path id="lp-circ" d="M22,80 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs>
+            <text><textPath href="#lp-circ" startOffset="13" textLength="156" lengthAdjust="spacing">HORNEADO HOY</textPath></text>
+            <text><textPath href="#lp-circ" startOffset="25%" text-anchor="middle">·</textPath></text>
+            <text><textPath href="#lp-circ" startOffset="195.2" textLength="156" lengthAdjust="spacing">ALMA ARTESANAL</textPath></text>
+            <text><textPath href="#lp-circ" startOffset="50%" text-anchor="middle">·</textPath></text>
+          </svg>
+          <img src="assets/img/pan-iso.webp" alt="" width="34" height="48">
+        </div>
       </div>
     </div>
   </section>
 
-  <section id="horneamos" aria-labelledby="horneamos-titulo">
-    <div class="wrap horneamos">
+  <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Masa madre</span><span>Medialunas de manteca</span><span>Pan de campo</span><span>Croissants</span><span>Budines</span><span>Masa fina</span><span>Café para llevar</span><span>Masa madre</span><span>Medialunas de manteca</span><span>Pan de campo</span><span>Croissants</span><span>Budines</span><span>Masa fina</span><span>Café para llevar</span></div></div>
+
+  <section id="obrador" aria-labelledby="obrador-titulo">
+    <div class="wrap sec grid2">
+      <div class="obrador-media">
+        <figure class="blob obrador-photo lp-b3"><img src="assets/img/obrador.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Obrador de La Panadería: mesa de trabajo de madera y acero, laminadora y batidoras sobre piso damero"></figure>
+        <div class="tag"><span>el obrador</span><span>a la vista</span></div>
+      </div>
+      <div class="stack">
+        <span class="eyebrow mc">Hecho acá mismo</span>
+        <h2 id="obrador-titulo" class="mc">Todo pasa delante tuyo</h2>
+        <p class="lead">Amasamos y horneamos en el local, con equipamiento profesional que nos permite lograr siempre el mismo resultado. Lo que ves en la vidriera salió del horno hoy.</p>
+        <ol class="pasos">
+          <li><span class="rn">I</span><span><b>Amasado en el local</b><small>Cada masa se prepara acá, a la vista.</small></span></li>
+          <li><span class="rn">II</span><span><b>Horneado del día</b><small>Lo que está en la vidriera salió hoy del horno.</small></span></li>
+          <li><span class="rn">III</span><span><b>Calidad constante</b><small>Equipamiento profesional, el mismo resultado siempre.</small></span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section id="horneamos" class="horneamos" aria-labelledby="horneamos-titulo">
+    <div class="wrap sec">
       <div class="head-center">
         <span class="eyebrow">Del horno a tu mesa</span>
         <h2 id="horneamos-titulo">Qué horneamos</h2>
@@ -121,92 +139,70 @@
       </div>
       <div class="prod">
         <article class="card">
-          <figure class="photo"><img class="cover" src="assets/img/panes.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Variedad de panes artesanales: pan de semillas, de salvado, baguettes y miñones sobre una tabla de madera"></figure>
-          <div class="card-body">
-            <div class="card-head"><h3>Panes</h3><span class="num" aria-hidden="true">I</span></div>
-            <ul class="lista">
-              <li><i class="rombo"></i>Masa madre</li>
-              <li><i class="rombo"></i>Pan de campo</li>
-              <li><i class="rombo"></i>Pan de molde</li>
-              <li><i class="rombo"></i>Pan de todos los días</li>
-            </ul>
-          </div>
+          <figure class="blob lp-b1"><img src="assets/img/panes.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Panes artesanales de semillas, salvado, baguettes y miñones sobre una tabla de madera"></figure>
+          <div class="card-head"><h3>Panes</h3></div>
+          <ul class="lista"><li><i class="rombo"></i>Masa madre</li><li><i class="rombo"></i>Pan de campo</li><li><i class="rombo"></i>Pan de molde</li><li><i class="rombo"></i>De todos los días</li></ul>
         </article>
         <article class="card">
-          <figure class="photo"><img class="cover" src="assets/img/medialunas.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Bandeja de medialunas y croissants dorados, algunos con chocolate y glaseado blanco"></figure>
-          <div class="card-body">
-            <div class="card-head"><h3>Facturas</h3><span class="num" aria-hidden="true">II</span></div>
-            <ul class="lista">
-              <li><i class="rombo"></i>Medialunas de manteca</li>
-              <li><i class="rombo"></i>Medialunas de grasa</li>
-              <li><i class="rombo"></i>Croissants</li>
-              <li><i class="rombo"></i>Las de siempre</li>
-            </ul>
-          </div>
+          <figure class="blob lp-b2 lp-d1"><img src="assets/img/medialunas.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Bandeja de medialunas y croissants dorados"></figure>
+          <div class="card-head"><h3>Facturas</h3></div>
+          <ul class="lista"><li><i class="rombo"></i>Medialunas de manteca</li><li><i class="rombo"></i>Medialunas de grasa</li><li><i class="rombo"></i>Croissants</li><li><i class="rombo"></i>Las de siempre</li></ul>
         </article>
         <article class="card">
-          <figure class="photo"><img class="cover" src="assets/img/pasteleria-torta.webp" width="960" height="720" loading="lazy" decoding="async" alt="Torta de pistacho con crema verde, frutillas, arándanos y pistachos por encima"></figure>
-          <div class="card-body">
-            <div class="card-head"><h3>Pastelería</h3><span class="num" aria-hidden="true">III</span></div>
-            <ul class="lista">
-              <li><i class="rombo"></i>Tortas</li>
-              <li><i class="rombo"></i>Budines</li>
-              <li><i class="rombo"></i>Masa fina</li>
-              <li><i class="rombo"></i>Masa seca</li>
-            </ul>
-          </div>
+          <figure class="blob lp-b3 lp-d2"><img src="assets/img/pasteleria-torta.webp" width="720" height="945" loading="lazy" decoding="async" alt="Torta de masa hojaldrada con crema de chocolate, nueces caramelizadas, almendras y hilos de chocolate blanco"></figure>
+          <div class="card-head"><h3>Pastelería</h3></div>
+          <ul class="lista"><li><i class="rombo"></i>Tortas</li><li><i class="rombo"></i>Budines</li><li><i class="rombo"></i>Masa fina</li><li><i class="rombo"></i>Masa seca</li></ul>
         </article>
       </div>
     </div>
   </section>
 
-  <section id="vereda" class="vereda" aria-labelledby="vereda-titulo">
-    <div class="wrap section split">
-      <div class="col-media">
-        <figure class="photo photo-cafe">
-          <img class="cover" src="assets/img/cafe-para-llevar.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Café con leche con arte latte en vaso para llevar, frente a la puerta de La Panadería de Green Garden">
-        </figure>
-      </div>
-      <div class="col-text">
-        <span class="eyebrow">Para llevar</span>
-        <h2 id="vereda-titulo">Un café y algo rico para el camino</h2>
-        <p class="lead">Pedís, retirás y seguís viaje. Es el mismo café que servimos en Green Garden.</p>
-        <ol class="pasos">
-          <li><span class="num">I</span>Pedís</li>
-          <li><span class="num">II</span>Retirás</li>
-          <li><span class="num">III</span>Seguís viaje</li>
+  <section id="llevar" class="llevar" aria-labelledby="llevar-titulo">
+    <div class="wrap sec grid2">
+      <div class="stack">
+        <span class="eyebrow mc">Para llevar</span>
+        <h2 id="llevar-titulo" class="mc">Un café y algo rico para el camino</h2>
+        <p class="lead">Es el mismo café que servimos en Green Garden, listo para llevar con lo que más te guste del mostrador.</p>
+        <ol class="steps">
+          <li><span class="circ">I</span><b>Pedís</b></li>
+          <li><span class="circ">II</span><b>Retirás</b></li>
+          <li><span class="circ">III</span><b>Seguís viaje</b></li>
         </ol>
       </div>
+      <div class="llevar-media">
+        <figure class="blob llevar-photo lp-b2 lp-d2"><img src="assets/img/cafe-para-llevar.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Café con leche con arte latte en vaso para llevar, frente a la puerta de La Panadería"></figure>
+        <div class="pill"><i aria-hidden="true"></i><span>el café de Green Garden</span></div>
+      </div>
     </div>
   </section>
 
-  <section class="dark on-dark gg" aria-labelledby="gg-titulo">
-    <div class="wrap section split">
-      <div class="col-text">
-        <div class="logos">
-          <img src="assets/img/pan-iso.webp" alt="La Panadería" width="46" height="64" loading="lazy" decoding="async">
-          <span aria-hidden="true"></span>
-          <img src="assets/img/gg-logo-light.webp" alt="Green Garden" width="128" height="64" loading="lazy" decoding="async">
-        </div>
-        <span class="eyebrow">puerta con puerta</span>
-        <h2 id="gg-titulo">Al lado de Green Garden</h2>
-        <p class="lead">La panadería es parte de Green Garden: la misma cocina y la misma calidad, ahora también para llevar.</p>
-        <a class="btn btn-ghost" href="https://www.greengarden.com.ar" target="_blank" rel="noopener">Ir a Green Garden
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d6b36a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
-        </a>
-      </div>
-      <div class="col-media">
-        <figure class="photo photo-dark photo-gg">
-          <img class="cover" src="assets/img/fachadas-juntas.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Fachada de La Panadería de Green Garden, con su cartel iluminado y flores en la vereda, junto a la fachada de Green Garden con toldos a rayas">
+  <section class="gg" aria-labelledby="gg-titulo">
+    <div class="wrap sec grid2">
+      <div class="gg-media">
+        <div class="gg-ring lp-b2 lp-d1" aria-hidden="true"></div>
+        <figure class="blob gg-photo lp-b4">
+          <img src="assets/img/fachadas-juntas.webp" width="900" height="1200" loading="lazy" decoding="async" alt="Vereda de calle 11: a la izquierda La Panadería con su cartel iluminado y flores, a la derecha la fachada de Green Garden con toldos a rayas">
+          <div class="mk mk-1"><span class="mk-pin"></span><span class="mk-line"></span><span class="mk-label"><span class="circ">I</span><b>La Panadería</b></span></div>
+          <div class="mk mk-2"><span class="mk-label"><span class="circ">II</span><b>Green Garden</b></span><span class="mk-line"></span><span class="mk-pin"></span></div>
         </figure>
       </div>
+      <div class="stack" style="gap:24px">
+        <span class="eyebrow mc">puerta con puerta</span>
+        <h2 id="gg-titulo" class="mc">Al lado de Green Garden</h2>
+        <p class="lead">La panadería es parte de Green Garden: la misma cocina y la misma calidad, ahora también para llevar.</p>
+        <ol class="gg-list">
+          <li><span class="circ">I</span><span><b>La Panadería</b><small>Calle 11 N° 871 · pan, facturas y café para llevar</small></span></li>
+          <li><span class="circ">II</span><span><b>Green Garden</b><small>El restaurante, la puerta de al lado</small></span></li>
+        </ol>
+        <a class="btn btn-ghost" href="https://www.greengarden.com.ar" target="_blank" rel="noopener">Ir a Green Garden <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+      </div>
     </div>
   </section>
 
-  <section id="visitanos" aria-labelledby="visita-titulo">
-    <div class="wrap visitanos">
-      <div class="col-text">
-        <span class="eyebrow">en el corazón de la ciudad</span>
+  <section id="visitanos" class="visitanos" aria-labelledby="visita-titulo">
+    <div class="wrap sec grid2">
+      <div class="stack">
+        <span class="eyebrow mc">En el corazón de la ciudad</span>
         <h2 id="visita-titulo">Dónde estamos</h2>
         <div class="datos">
           <div class="dato">
@@ -215,7 +211,7 @@
           </div>
           <div class="dato">
             <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-            <span><small>Horario</small><b>Martes a domingo · 07:00 — 23:00 · Lunes cerrado</b></span>
+            <span><small>Horario</small><b>Lunes a lunes · 07:00 a 23:00</b><span class="chip" data-status><span class="dot" aria-hidden="true"></span><span data-status-short>Abierto ahora</span></span></span>
           </div>
           <a class="dato" href="https://www.instagram.com/lapanaderiagreengarden/" target="_blank" rel="noopener">
             <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg></span>
@@ -227,9 +223,7 @@
         <div class="mapa">
           <iframe title="Mapa: Calle 11 N° 871 e/ 49 y 50, La Plata" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3271.52609758959!2d-57.95688462424645!3d-34.918340472842736!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95a2e7afb98ab109%3A0x42e738b1f7d0a987!2sLa%20panaderia%20de%20green%20garden!5e0!3m2!1ses!2sar!4v1795787514822!5m2!1ses!2sar"></iframe>
         </div>
-        <a class="btn btn-solid btn-map" href="https://www.google.com/maps/search/?api=1&amp;query=Calle%2011%20871%2C%20La%20Plata%2C%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Abrir en Google Maps
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d6b36a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
-        </a>
+        <a class="btn btn-solid" href="https://www.google.com/maps/search/?api=1&amp;query=Calle%2011%20871%2C%20La%20Plata%2C%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Abrir en Google Maps <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d6b36a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
       </div>
     </div>
   </section>
@@ -242,20 +236,20 @@
       <div class="foot-cols">
         <nav class="foot-col" aria-label="Pie de página">
           <h3>La panadería</h3>
-          <a href="#mirada">El obrador</a>
+          <a href="#obrador">El obrador</a>
           <a href="#horneamos">Qué horneamos</a>
-          <a href="#vereda">Para llevar</a>
+          <a href="#llevar">Para llevar</a>
           <a href="#visitanos">Dónde estamos</a>
         </nav>
         <div class="foot-col">
           <h3>Visitanos</h3>
           <span>Calle 11 N° 871 e/ 49 y 50<br>La Plata, Buenos Aires</span>
-          <span>Martes a domingo<br>07:00 — 23:00<br>Lunes cerrado</span>
+          <span>Lunes a lunes<br>07:00 — 23:00</span>
         </div>
-        <div class="foot-col">
-          <h3>Parte de</h3>
-          <a href="https://www.greengarden.com.ar" target="_blank" rel="noopener"><img src="assets/img/gg-logo-light.webp" alt="Green Garden" width="120" height="60" loading="lazy" decoding="async"></a>
-        </div>
+      </div>
+      <div class="foot-col foot-last">
+        <h3>Parte de</h3>
+        <a href="https://www.greengarden.com.ar" target="_blank" rel="noopener"><img src="assets/img/gg-logo-light.webp" alt="Green Garden" width="120" height="60" loading="lazy" decoding="async"></a>
       </div>
     </div>
     <div class="divider full" aria-hidden="true"><i></i></div>
@@ -265,6 +259,7 @@
     </div>
   </div>
 </footer>
+</div>
 
 <script src="main.js" defer></script>
 </body>
