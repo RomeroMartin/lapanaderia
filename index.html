@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>La Panadería de Green Garden</title>
-<meta name="description" content="Pan, facturas y café todos los días. La Panadería de Green Garden, Calle 11 N° 871 e/ 49 y 50, La Plata. Abierto todos los días de 07:00 a 23:00.">
+<meta name="description" content="Pan, facturas y café todos los días. La Panadería de Green Garden, Calle 11 N° 871 e/ 49 y 50, La Plata. Abierto todos los días: lunes de 07:00 a 17:00 y de martes a domingo de 07:00 a 23:00.">
 <meta name="theme-color" content="#002f2a">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_AR">
@@ -25,7 +25,7 @@
 <link rel="icon" type="image/png" sizes="48x48" href="assets/img/favicon-48.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Bakery","name":"La Panadería de Green Garden","url":"https://lapanaderiagreengarden.com.ar/","image":"https://lapanaderiagreengarden.com.ar/assets/img/og-image.jpg","description":"Pan, facturas, pastelería y café para llevar, al lado de Green Garden.","servesCuisine":"Panadería","sameAs":["https://www.instagram.com/lapanaderiagreengarden/"],"address":{"@type":"PostalAddress","streetAddress":"Calle 11 N° 871 e/ 49 y 50","addressLocality":"La Plata","addressRegion":"Buenos Aires","addressCountry":"AR"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"07:00","closes":"23:00"}],"parentOrganization":{"@type":"Organization","name":"Green Garden","url":"https://www.greengarden.com.ar"}}
+{"@context":"https://schema.org","@type":"Bakery","name":"La Panadería de Green Garden","url":"https://lapanaderiagreengarden.com.ar/","image":"https://lapanaderiagreengarden.com.ar/assets/img/og-image.jpg","description":"Pan, facturas, pastelería y café para llevar, al lado de Green Garden.","servesCuisine":"Panadería","sameAs":["https://www.instagram.com/lapanaderiagreengarden/"],"address":{"@type":"PostalAddress","streetAddress":"Calle 11 N° 871 e/ 49 y 50","addressLocality":"La Plata","addressRegion":"Buenos Aires","addressCountry":"AR"},"telephone":"+54 9 221 204-4260","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"07:00","closes":"17:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],"opens":"07:00","closes":"23:00"}],"parentOrganization":{"@type":"Organization","name":"Green Garden","url":"https://www.greengarden.com.ar"}}
 </script>
 <link rel="preload" href="assets/fonts/GreenFont-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/GreenFont-Numeros.woff2" as="font" type="font/woff2" crossorigin>
@@ -39,7 +39,7 @@
 <div class="topbar">
   <div class="topbar-in">
     <div class="status" data-status role="status"><span class="dot" aria-hidden="true"></span><span data-status-text>Abierto ahora · hasta las 23:00</span></div>
-    <div class="topaddr"><span>Lunes a lunes · 07:00 a 23:00</span><i aria-hidden="true"></i><span>Calle 11 N° 871 e/ 49 y 50 · La Plata</span></div>
+    <div class="topaddr"><span>Lun 07 a 17 · Mar a dom 07 a 23</span><i aria-hidden="true"></i><span>Calle 11 N° 871 e/ 49 y 50 · La Plata</span></div>
   </div>
 </div>
 
@@ -54,6 +54,7 @@
       <a href="#horneamos">Qué horneamos</a>
       <a href="#llevar">Para llevar</a>
       <a href="#visitanos">Dónde estamos</a>
+      <a href="pedidos/" class="nav-fiestas" data-fiestas>Pedidos de fiestas</a>
     </nav>
     <a class="btn btn-solid btn-sm cta-desk" href="https://www.google.com/maps/search/?api=1&amp;query=Calle%2011%20871%2C%20La%20Plata%2C%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#d6b36a" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
@@ -69,6 +70,7 @@
     <a href="#horneamos">Qué horneamos <span>→</span></a>
     <a href="#llevar">Para llevar <span>→</span></a>
     <a href="#visitanos">Dónde estamos <span>→</span></a>
+    <a href="pedidos/" data-fiestas>Pedidos de fiestas <span>→</span></a>
     <a class="btn btn-gold" href="https://www.google.com/maps/search/?api=1&amp;query=Calle%2011%20871%2C%20La%20Plata%2C%20Buenos%20Aires%2C%20Argentina" target="_blank" rel="noopener">Cómo llegar</a>
   </nav>
 </header>
@@ -83,10 +85,11 @@
         <div class="hero-btns">
           <a class="btn btn-solid" href="#horneamos">Mirá qué horneamos</a>
           <a class="btn btn-line" href="#visitanos">Dónde estamos</a>
+          <a class="btn btn-gold" href="pedidos/" data-fiestas>Pedidos de fiestas</a>
         </div>
         <div class="hero-meta">
-          <div><strong>07 a 23</strong><small>horario de atención</small></div>
-          <div><strong>LUN a LUN</strong><small>abierto todos los días</small></div>
+          <div><strong>07 a 23</strong><small>mar a dom · lunes 07 a 17</small></div>
+          <div><strong>LUN a DOM</strong><small>abierto todos los días</small></div>
           <div><strong>Calle 11</strong><small>e/ 49 y 50 · N° 871</small></div>
         </div>
       </div>
@@ -211,11 +214,15 @@
           </div>
           <div class="dato">
             <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
-            <span><small>Horario</small><b>Lunes a lunes · 07:00 a 23:00</b><span class="chip" data-status><span class="dot" aria-hidden="true"></span><span data-status-short>Abierto ahora</span></span></span>
+            <span><small>Horario</small><b>Lunes · 07:00 a 17:00<br>Martes a domingo · 07:00 a 23:00</b><span class="chip" data-status><span class="dot" aria-hidden="true"></span><span data-status-short>Abierto ahora</span></span></span>
           </div>
           <a class="dato" href="https://www.instagram.com/lapanaderiagreengarden/" target="_blank" rel="noopener">
             <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg></span>
             <span><small>Instagram</small><b>@lapanaderiagreengarden</b></span>
+          </a>
+          <a class="dato" href="https://wa.me/5492212044260?text=%C2%A1Hola!%20Les%20escribo%20desde%20la%20web%20de%20La%20Panader%C3%ADa." target="_blank" rel="noopener">
+            <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></span>
+            <span><small>WhatsApp</small><b>221 204-4260</b></span>
           </a>
         </div>
       </div>
@@ -240,11 +247,13 @@
           <a href="#horneamos">Qué horneamos</a>
           <a href="#llevar">Para llevar</a>
           <a href="#visitanos">Dónde estamos</a>
+          <a href="pedidos/" data-fiestas>Pedidos de fiestas</a>
         </nav>
         <div class="foot-col">
           <h3>Visitanos</h3>
           <span>Calle 11 N° 871 e/ 49 y 50<br>La Plata, Buenos Aires</span>
-          <span>Lunes a lunes<br>07:00 — 23:00</span>
+          <span>Lunes 07:00 — 17:00<br>Martes a domingo 07:00 — 23:00</span>
+          <a href="https://wa.me/5492212044260?text=%C2%A1Hola!%20Les%20escribo%20desde%20la%20web%20de%20La%20Panader%C3%ADa." target="_blank" rel="noopener">WhatsApp 221 204-4260</a>
         </div>
       </div>
       <div class="foot-col foot-last">
@@ -260,6 +269,10 @@
   </div>
 </footer>
 </div>
+
+<a class="wa-float" href="https://wa.me/5492212044260?text=%C2%A1Hola!%20Les%20escribo%20desde%20la%20web%20de%20La%20Panader%C3%ADa." target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp">
+  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
 
 <script src="main.js" defer></script>
 </body>

@@ -4,6 +4,7 @@ Sitio estático (HTML + CSS + JS vanilla), sin build.
 
 ```
 index.html
+pedidos/{index.html,pedidos.css,pedidos.js}  ← pedidos de fiestas (arma el pedido y lo envía por WhatsApp)
 styles.css
 main.js
 assets/{img,fonts}
@@ -23,3 +24,8 @@ Conectar este repo en un proyecto de Cloudflare Workers. Comando de deploy: `npx
 
 ## Imágenes
 Siempre en formato `.webp` dentro de `assets/img/`.
+
+## Pedidos de fiestas
+- Precios, productos, días y horarios: bloque «DATOS PARA EDITAR» al inicio de `pedidos/pedidos.js`. Para habilitar un producto «Próximamente», borrar `prox:true`.
+- El pedido no tiene fecha tope. Los accesos del menú (`data-fiestas`) se ocultan pasado `FIESTAS_HASTA` en `main.js`.
+- No se guarda nada en servidor: el pedido viaja en el mensaje de WhatsApp. En el navegador solo se recuerda el carrito (sessionStorage).

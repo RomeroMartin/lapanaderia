@@ -23,6 +23,7 @@
 }
 
 *,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:var(--sans);color:var(--tinta);background:var(--crema);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{max-width:100%;display:block}
@@ -53,6 +54,7 @@ h2{color:var(--verde);font-size:clamp(40px,4.8vw,64px);line-height:.95;letter-sp
 .divider.full::before,.divider.full::after{flex:1;width:auto;background:rgba(214,179,106,.4)}
 
 /* ---------- botones ---------- */
+.cta-desk{white-space:nowrap}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 30px;border-radius:999px;text-decoration:none;font-size:14px;letter-spacing:.16em;text-transform:uppercase;transition:background .2s,color .2s,border-color .2s}
 .btn-solid{background:var(--verde);color:var(--crema)}
 .btn-solid:hover{background:var(--verde-2);color:var(--crema)}
@@ -92,10 +94,11 @@ h2{color:var(--verde);font-size:clamp(40px,4.8vw,64px);line-height:.95;letter-sp
 .header-in{max-width:1240px;margin:0 auto;padding:0 var(--gutter);height:88px;display:flex;align-items:center;justify-content:space-between;gap:24px}
 .brand{display:flex;align-items:center;gap:14px;text-decoration:none}
 .brand img{height:44px;width:auto}
-.brand-name{font-family:var(--display);line-height:1;font-size:24px;letter-spacing:.06em;text-transform:uppercase;color:var(--verde)}
+.brand-name{white-space:nowrap;font-family:var(--display);line-height:1;font-size:24px;letter-spacing:.06em;text-transform:uppercase;color:var(--verde)}
 .nav-desk{display:flex;gap:36px;font-size:13px;letter-spacing:.16em;text-transform:uppercase}
-.nav-desk a{color:var(--verde);text-decoration:none;border-bottom:1px solid transparent;padding:6px 0}
+.nav-desk a{white-space:nowrap;color:var(--verde);text-decoration:none;border-bottom:1px solid transparent;padding:6px 0}
 .nav-desk a:hover{color:var(--dorado-txt);border-bottom-color:var(--dorado)}
+.nav-desk a.nav-fiestas{color:var(--dorado-txt);border-bottom-color:var(--dorado)}
 .menu-btn{display:none;flex:none;width:48px;height:48px;align-items:center;justify-content:center;background:var(--verde);color:var(--crema);border:0;border-radius:50%;cursor:pointer;padding:0}
 .menu-btn .ico-close,.menu-btn[aria-expanded="true"] .ico-open{display:none}
 .menu-btn[aria-expanded="true"] .ico-close{display:block}
@@ -252,7 +255,13 @@ a.dato{align-items:center}
 .foot-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:13px;color:#A8A397}
 .foot-bottom a{color:var(--dorado)}
 
+/* ---------- WhatsApp flotante ---------- */
+.wa-float{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:max(18px,env(safe-area-inset-bottom,0px));z-index:40;width:58px;height:58px;border-radius:50%;background:var(--verde);color:var(--crema);border:1px solid var(--dorado);display:flex;align-items:center;justify-content:center;box-shadow:0 10px 26px rgba(0,47,42,.35);text-decoration:none;transition:background .2s,color .2s,transform .2s}
+.wa-float:hover{background:var(--dorado);color:var(--verde);transform:translateY(-2px)}
+
 /* ---------- responsive ---------- */
+@media (max-width:1400px){.nav-desk{gap:24px;letter-spacing:.1em}.header-in{gap:20px}}
+@media (max-width:1060px){.cta-desk{display:none}}
 @media (max-width:900px){
   .nav-desk,.topaddr{display:none}
   .card:nth-child(2){margin-top:0}
