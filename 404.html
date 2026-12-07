@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Página no encontrada · La Panadería de Green Garden</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#002f2a">
+<link rel="icon" type="image/png" sizes="48x48" href="/assets/img/favicon-48.png">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/GreenFont-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/MyriadPro-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+<style>
+.nf{min-height:100vh;min-height:100dvh;background:var(--verde);color:var(--crema);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;text-align:center;padding:40px max(24px,env(safe-area-inset-right,0px)) calc(40px + env(safe-area-inset-bottom,0px)) max(24px,env(safe-area-inset-left,0px))}
+.nf img{width:170px;height:auto}
+.nf .num{font-family:var(--display);font-size:clamp(96px,26vw,180px);line-height:.9;color:var(--dorado);letter-spacing:.02em}
+.nf h1{color:var(--crema);font-size:clamp(30px,6vw,48px);line-height:1;letter-spacing:.04em}
+.nf p{margin:0;max-width:30em;font-size:18px;line-height:1.6;color:var(--sobre-verde)}
+.nf .btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:6px}
+.nf .btn-line{border-color:rgba(214,179,106,.6);color:var(--crema)}
+.nf .btn-line:hover{background:var(--dorado);border-color:var(--dorado);color:var(--verde)}
+</style>
+</head>
+<body>
+<main class="nf">
+  <a href="/" aria-label="La Panadería de Green Garden, ir al inicio"><img src="/assets/img/pan-logo-light.webp" alt="La Panadería de Green Garden" width="210" height="148"></a>
+  <div class="num" aria-hidden="true">404</div>
+  <h1>Esta página no existe</h1>
+  <p>Puede que el link esté mal escrito o que ya no esté disponible. Mientras tanto, el pan sigue saliendo del horno.</p>
+  <div class="btns">
+    <a class="btn btn-gold" href="/">Ir al inicio</a>
+    <a class="btn btn-line" href="/pedidos/" data-fiestas>Pedidos de fiestas</a>
+    <a class="btn btn-line" href="https://wa.me/5492212044260" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+</main>
+<script src="/main.js" defer></script>
+</body>
+</html>
