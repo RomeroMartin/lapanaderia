@@ -5,6 +5,7 @@
   var btn = document.getElementById('menu-btn');
   var nav = document.getElementById('nav-mob');
 
+  if (btn && nav) (function () {
   function setMenu(open) {
     btn.setAttribute('aria-expanded', String(open));
     btn.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
@@ -26,6 +27,7 @@
   window.matchMedia('(min-width: 641px)').addEventListener('change', function (e) {
     if (e.matches) setMenu(false);
   });
+  })();
 
   // Abierto / cerrado (hora de Buenos Aires).
   // Lunes 07:00 a 17:00 · martes a domingo 07:00 a 23:00
@@ -70,5 +72,6 @@
   }
 
   // Año del footer
-  document.getElementById('year').textContent = new Date().getFullYear();
+  var yr = document.getElementById('year');
+  if (yr) yr.textContent = new Date().getFullYear();
 })();
