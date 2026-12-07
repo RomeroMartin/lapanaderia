@@ -99,3 +99,38 @@
 button.ped-cta{border:0}
 .ped-resumen-box .ped-copiar{background:transparent;color:var(--crema);border:1px solid rgba(214,179,106,.6)}
 .ped-resumen-box .ped-copiar:hover{background:var(--dorado);color:var(--verde)}
+
+/* ---------- tema verde: fondo verde, texto crema, detalles dorados ---------- */
+.pedidos-page main{background:var(--verde);color:var(--crema)}
+.ped-head h1{color:var(--crema)}
+.ped-head .eyebrow{color:var(--dorado)}
+.ped-head .lead{color:var(--sobre-verde)}
+.ped-fecha{background:var(--verde-2);border:1px solid rgba(214,179,106,.35)}
+.ped-fecha b{color:var(--dorado)}
+.ped-fecha span{color:var(--sobre-verde)}
+.ped-nota{color:var(--sobre-verde)}
+.ped-aviso{background:var(--verde-2);border:1px solid rgba(214,179,106,.35);color:var(--crema)}
+.ped-aviso a{color:var(--dorado)}
+.ped-sec{border-top-color:rgba(214,179,106,.3)}
+.ped-sec h2{color:var(--crema)}
+.ped-sec-h .circ{border-color:var(--dorado);color:var(--dorado)}
+.ped-sec.err{outline-color:var(--dorado)}
+.ped-grupo-t{color:var(--dorado);border-bottom-color:rgba(214,179,106,.6)}
+.ped-row{border-bottom-color:rgba(246,241,230,.12)}
+.ped-row .n strong{color:var(--crema)}
+.ped-row .n small{color:var(--sobre-verde)}
+.ped-row .n .precio{color:var(--dorado)}
+.ped-row .prox{color:var(--dorado)}
+.ped-row.on .n strong{color:var(--dorado)}
+.ped-step button{color:var(--crema)}
+.ped-step button:hover:not(:disabled){background:var(--dorado);border-color:var(--dorado);color:var(--verde)}
+.ped-step output{color:var(--crema)}
+.ped-chip{color:var(--crema)}
+.ped-chip:hover{background:var(--verde-2)}
+.ped-chip[aria-pressed="true"]{background:var(--dorado);border-color:var(--dorado);color:var(--verde)}
+.ped-sec label,.ped-sec label small{color:var(--sobre-verde)}
+.ped-sec input,.ped-sec textarea{background:var(--verde-2);border-color:rgba(214,179,106,.4);color:var(--crema)}
+.ped-sec input::placeholder,.ped-sec textarea::placeholder{color:#8FA39E}
+.ped-sec input[aria-invalid="true"]{border-color:var(--dorado);outline-color:var(--dorado)}
+.ped-resumen-box{background:var(--verde-2);border:1px solid rgba(214,179,106,.5)}
+.ped-resumen-box .ped-ultimo{border-color:rgba(214,179,106,.4)}
