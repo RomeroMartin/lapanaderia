@@ -1,0 +1,103 @@
+/* Pedidos de fiestas · se apoya en /styles.css (variables, tipografías, botones, header y footer) */
+
+/* ---------- cabecera de la página ---------- */
+.ped-head{padding-block:clamp(40px,6vw,80px) clamp(24px,4vw,48px)}
+.ped-head .wrap{display:flex;flex-direction:column;gap:24px}
+.ped-head h1{color:var(--verde);font-size:clamp(46px,6.4vw,92px);line-height:.92;letter-spacing:.01em}
+.ped-head h1 span{color:var(--dorado)}
+.ped-head .lead{max-width:36em}
+.ped-fechas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;max-width:640px}
+.ped-fecha{background:var(--crema-3);border-radius:6px;padding:20px 22px;display:flex;flex-direction:column;gap:6px}
+.ped-fecha b{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:26px;letter-spacing:.05em;color:var(--verde);line-height:1}
+.ped-fecha span{font-size:15px;color:var(--tinta-2);line-height:1.5}
+.ped-nota{margin:0;font-size:14px;color:var(--gris);max-width:44em}
+.ped-aviso{background:var(--crema-3);border-radius:6px;padding:18px 22px;margin:0 0 24px}
+
+/* ---------- layout del formulario ---------- */
+.ped-form{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;padding-bottom:clamp(64px,8vw,112px);align-items:start}
+@media (min-width:960px){
+  .ped-form{grid-template-columns:minmax(0,1fr) 400px;gap:clamp(40px,5vw,72px)}
+  .ped-side{position:sticky;top:24px}
+}
+.ped-col{display:flex;flex-direction:column}
+
+.ped-sec{display:flex;flex-direction:column;gap:18px;padding-block:32px;border-top:1px solid var(--linea);scroll-margin-top:24px}
+.ped-sec:first-child{border-top:0;padding-top:8px}
+.ped-sec.err{outline:2px solid var(--dorado-txt);outline-offset:10px;border-radius:2px}
+.ped-sec-h{display:flex;align-items:center;gap:16px}
+.ped-sec-h .circ{flex:none;width:44px;height:44px;border-radius:50%;border:1px solid var(--dorado);display:flex;align-items:center;justify-content:center;font-family:var(--display);font-size:20px;color:var(--dorado-txt)}
+.ped-sec h2{font-size:clamp(28px,3.2vw,38px);line-height:1;letter-spacing:.04em}
+
+/* ---------- productos ---------- */
+.ped-grupo-t{font-size:22px;letter-spacing:.06em;color:var(--dorado-txt);margin:14px 0 0;padding-bottom:10px;border-bottom:1px solid var(--dorado)}
+.ped-row{display:flex;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid var(--linea)}
+.ped-row .n{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.ped-row .n strong{font-weight:400;font-size:18px;line-height:1.3;color:var(--tinta)}
+.ped-row .n small{font-size:14px;line-height:1.45;color:var(--gris)}
+.ped-row .n .precio{font-family:var(--italic);font-size:17px;color:var(--dorado-txt)}
+.ped-row .prox{align-self:flex-start;margin-top:6px;border:1px solid var(--dorado);color:var(--dorado-txt);font-size:11px;letter-spacing:.16em;text-transform:uppercase;padding:3px 10px;border-radius:999px}
+.ped-row.soon .n strong{opacity:.65}
+.ped-row.on .n strong{color:var(--verde);font-weight:600}
+.ped-step{display:flex;align-items:center;gap:4px;flex:none}
+.ped-step button{width:44px;height:44px;border-radius:50%;border:1px solid var(--dorado);background:transparent;color:var(--verde);font:400 22px/1 var(--sans);cursor:pointer;padding:0;transition:background .2s,color .2s}
+.ped-step button:hover:not(:disabled){background:var(--verde);color:var(--crema);border-color:var(--verde)}
+.ped-step button:disabled{opacity:.3;cursor:default}
+.ped-step output{width:30px;text-align:center;font-family:var(--display);font-size:22px;color:var(--verde);font-variant-numeric:tabular-nums}
+
+/* ---------- chips de día y horario ---------- */
+.ped-chips{display:flex;flex-wrap:wrap;gap:10px}
+.ped-chip{min-height:48px;padding:0 24px;border-radius:999px;border:1px solid var(--dorado);background:transparent;color:var(--verde);font:400 15px/1 var(--sans);letter-spacing:.06em;cursor:pointer;transition:background .2s,color .2s}
+.ped-chip:hover{background:var(--crema-3)}
+.ped-chip[aria-pressed="true"]{background:var(--verde);border-color:var(--verde);color:var(--crema)}
+
+/* ---------- campos ---------- */
+.ped-sec label{display:flex;flex-direction:column;gap:8px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris)}
+.ped-sec label small{font-size:14px;letter-spacing:0;text-transform:none;line-height:1.45;color:var(--gris)}
+.ped-sec input,.ped-sec textarea{width:100%;background:#fff;border:1px solid var(--linea);border-radius:6px;color:var(--tinta);font:400 17px var(--sans);letter-spacing:0;text-transform:none;padding:14px}
+.ped-sec input[aria-invalid="true"]{border-color:var(--dorado-txt);outline:1px solid var(--dorado-txt)}
+.ped-sec textarea{min-height:88px;resize:vertical}
+
+/* ---------- resumen ---------- */
+.ped-resumen-box{background:var(--verde);color:var(--crema);border-radius:6px;padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;gap:18px}
+.ped-resumen-box h2{color:var(--crema);font-size:32px;line-height:1;letter-spacing:.05em;padding-bottom:14px;border-bottom:1px solid rgba(214,179,106,.4)}
+.ped-resumen{display:flex;flex-direction:column;gap:8px;font-size:16px}
+.ped-linea{display:flex;justify-content:space-between;gap:14px}
+.ped-linea span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+.ped-linea.tot{border-top:1px solid rgba(214,179,106,.4);padding-top:12px;margin-top:6px;font-family:var(--display);font-size:24px;letter-spacing:.04em;text-transform:uppercase}
+.ped-linea.sena{color:var(--dorado);font-size:17px}
+.ped-linea.ret{color:var(--sobre-verde);font-family:var(--italic);font-size:16px;margin-top:4px}
+.ped-vacio{color:var(--sobre-verde);font-family:var(--italic);font-size:17px}
+.ped-falta{margin:0;font-family:var(--italic);font-size:16px;color:var(--dorado);min-height:0}
+.ped-falta:empty{display:none}
+.ped-cta{width:100%;min-height:58px}
+.ped-cta-off{opacity:.55}
+.ped-copiar{width:100%}
+.ped-copiado{margin:-8px 0 0;font-size:14px;color:var(--sobre-verde);min-height:0}
+.ped-copiado:empty{display:none}
+.ped-ultimo{display:flex;flex-direction:column;gap:4px;border:1px solid rgba(214,179,106,.5);border-radius:6px;padding:14px 16px;font-size:14px;color:var(--sobre-verde);line-height:1.5}
+.ped-ultimo b{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.06em;font-size:18px;color:var(--dorado)}
+.ped-ultimo span b{font-family:var(--sans);font-size:inherit;text-transform:none;letter-spacing:0;color:var(--crema);font-weight:600}
+.ped-hecho{margin:0;font-family:var(--italic);font-size:16px;color:var(--dorado)}
+
+/* ---------- barra fija mobile ---------- */
+.ped-bar{position:fixed;left:0;right:0;bottom:0;z-index:35;background:var(--verde);border-top:1px solid var(--dorado);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));box-shadow:0 -10px 28px rgba(0,47,42,.25)}
+.ped-bar-in{display:flex;align-items:center;justify-content:space-between;gap:14px;max-width:560px;margin:0 auto}
+.ped-bar-info{display:flex;flex-direction:column;line-height:1.15;color:var(--crema)}
+.ped-bar-info b{font-family:var(--display);font-weight:400;font-size:26px;letter-spacing:.04em}
+.ped-bar-info small{font-size:13px;color:var(--sobre-verde)}
+.ped-bar .btn{border:0;cursor:pointer;font-family:var(--sans)}
+@media (min-width:960px){.ped-bar{display:none!important}}
+@media (max-width:959px){
+  body.con-barra{padding-bottom:84px}
+  body.con-barra .wa-float{bottom:calc(88px + env(safe-area-inset-bottom,0px))}
+}
+@media (max-width:480px){
+  .ped-row{align-items:flex-start;flex-wrap:wrap}
+  .ped-row .n{flex-basis:100%}
+  .ped-step{margin-left:auto}
+}
+.ped-cta,.ped-copiar{cursor:pointer;font-family:var(--sans);border-width:1px}
+button.ped-cta{border:0}
+.ped-resumen-box .ped-copiar{background:transparent;color:var(--crema);border:1px solid rgba(214,179,106,.6)}
+.ped-resumen-box .ped-copiar:hover{background:var(--dorado);color:var(--verde)}
+@media (max-width:959px){.pedidos-page .wa-float{display:none}}
