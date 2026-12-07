@@ -66,7 +66,7 @@ Los accesos a `/pedidos/` (menú, hero, footer, `/link/`) tienen el atributo `da
 - Horarios reales: **lunes 07:00 a 17:00, martes a domingo 07:00 a 23:00**. Están en `main.js` (`closeAt`, estado Abierto/Cerrado), en los datos estructurados de `index.html` y en varios textos. Si cambian, buscar `17:00` en el repo.
 
 ## Página de links (`/link/`)
-Página mobile para la bio de Instagram y otros perfiles: logo, estado Abierto/Cerrado y botones a pedidos de fiestas, WhatsApp, cómo llegar, Instagram, la web y Green Garden. Para agregar o quitar un botón, editar `link/index.html`. El botón de pedidos se oculta solo con `data-fiestas`. No está en el `sitemap.xml` a propósito.
+Página mobile para la bio de Instagram y otros perfiles: logo, estado Abierto/Cerrado y botones a pedidos de fiestas, WhatsApp, cómo llegar y la web, más una sección "Parte de Green Garden" con su logo y su web. No lleva botón de Instagram (el link vive ahí). Para agregar o quitar un botón, editar `link/index.html`. El botón de pedidos se oculta solo con `data-fiestas`. No está en el `sitemap.xml` a propósito.
 
 ## Probar y publicar
 - Local: `python3 -m http.server 8000` y abrir `http://localhost:8000/pedidos/`.
