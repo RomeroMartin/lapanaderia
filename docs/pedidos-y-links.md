@@ -72,3 +72,6 @@ Página mobile para la bio de Instagram y otros perfiles: logo, estado Abierto/C
 - Local: `python3 -m http.server 8000` y abrir `http://localhost:8000/pedidos/`.
 - Cada merge a `main` se publica solo (Cloudflare Workers Builds).
 - Vista previa de ramas: requiere `"previews": {}` en `wrangler.jsonc`. Sin eso el build de ramas falla con "missing a `previews` block". La URL aparece en el comentario de Cloudflare en el PR o en el panel (Workers → lapanaderia → Previews).
+
+## Página 404
+`404.html` se muestra cuando se abre una URL que no existe. Se activa con `"not_found_handling": "404-page"` en `wrangler.jsonc` (sin eso Cloudflare devuelve su error por defecto). Usa `/styles.css` con rutas absolutas para verse bien en cualquier ruta, y tiene `noindex`.

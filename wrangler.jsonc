@@ -2,7 +2,8 @@
   "name": "lapanaderia",
   "compatibility_date": "2025-01-01",
   "assets": {
-    "directory": "./"
+    "directory": "./",
+    "not_found_handling": "404-page"
   },
   "previews": {}
 }
