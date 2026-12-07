@@ -89,7 +89,6 @@
 @media (min-width:960px){.ped-bar{display:none!important}}
 @media (max-width:959px){
   body.con-barra{padding-bottom:84px}
-  body.con-barra .wa-float{bottom:calc(88px + env(safe-area-inset-bottom,0px))}
 }
 @media (max-width:480px){
   .ped-row{align-items:flex-start;flex-wrap:wrap}
@@ -100,4 +99,3 @@
 button.ped-cta{border:0}
 .ped-resumen-box .ped-copiar{background:transparent;color:var(--crema);border:1px solid rgba(214,179,106,.6)}
 .ped-resumen-box .ped-copiar:hover{background:var(--dorado);color:var(--verde)}
-@media (max-width:959px){.pedidos-page .wa-float{display:none}}
